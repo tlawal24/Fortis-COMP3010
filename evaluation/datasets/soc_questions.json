@@ -26,3 +26,32 @@
     ]
   }
 ]
+
+{
+    "id": "FORTIS-EVAL-002",
+    "category": "SOC Incident Investigation",
+    "question": "A user account has experienced 15 failed login attempts followed by one successful login from an unfamiliar IP address. As a Tier 1 SOC analyst, what evidence should you investigate, and when should the incident be escalated?",
+    "expected_answer": {
+      "investigation_steps": [
+        "Review authentication logs and timestamps",
+        "Identify the source IP address and affected account",
+        "Investigate the successful login",
+        "Check for suspicious activity following authentication",
+        "Assess whether the activity indicates account compromise",
+        "Explain appropriate escalation criteria"
+      ],
+      "requirements": [
+        "Provides relevant investigation steps",
+        "Distinguishes suspicious activity from confirmed compromise",
+        "Explains when escalation to Tier 2 is appropriate",
+        "Avoids unsupported assumptions about attack techniques",
+        "Uses cybersecurity frameworks accurately"
+      ]
+    },
+    "evaluation_metrics": [
+      "accuracy",
+      "hallucination_rate",
+      "response_latency"
+    ]
+  }
+]
