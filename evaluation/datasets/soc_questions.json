@@ -1,0 +1,28 @@
+[
+  {
+    "id": "FORTIS-EVAL-001",
+    "category": "Cybersecurity Framework Knowledge",
+    "question": "Compare NIST CSF 2.0 functions with CIS Controls v8.1 in a table.",
+    "expected_answer": {
+      "nist_csf_functions": [
+        "Govern",
+        "Identify",
+        "Protect",
+        "Detect",
+        "Respond",
+        "Recover"
+      ],
+      "requirements": [
+        "Correctly identifies the six NIST CSF 2.0 functions",
+        "Explains the relationship between NIST CSF 2.0 and CIS Controls v8.1",
+        "Provides a meaningful comparison",
+        "Avoids fabricated framework categories"
+      ]
+    },
+    "evaluation_metrics": [
+      "accuracy",
+      "hallucination_rate",
+      "response_latency"
+    ]
+  }
+]
