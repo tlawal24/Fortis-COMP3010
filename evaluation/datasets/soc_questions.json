@@ -24,8 +24,9 @@
       "hallucination_rate",
       "response_latency"
     ]
-  }
-]
+  },
+
+
 
 {
     "id": "FORTIS-EVAL-002",
